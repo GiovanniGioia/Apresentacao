@@ -1,0 +1,6 @@
+{
+  "name": "Por Que Me Contratar em TI",
+  "description": "Um portfólio interativo e minimalista com 5 excelentes motivos para me contratar para sua equipe de Tecnologia da Informação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
